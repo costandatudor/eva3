@@ -1,0 +1,21 @@
+﻿using DepozitApp.Models;
+namespace DepozitApp.Seed
+{
+    public class DbSeeder
+    {
+        public static void Seed(DepozitContext context)
+        {
+            if (!context.Products.Any())
+            {
+                var products = new List<Product>
+                {
+                    new Product { Name = "Laptop", Category = "Electronics", Price = 1200m, Quantity = 10, CreatedAt = DateTime.Now },
+                    new Product { Name = "Smartphone", Category = "Electronics", Price = 800m, Quantity = 20, CreatedAt = DateTime.Now },
+                    new Product { Name = "Desk Chair", Category = "Furniture", Price = 150m, Quantity = 15, CreatedAt = DateTime.Now }
+                };
+                context.Products.AddRange(products);
+                context.SaveChanges();
+            }
+        }
+    }
+}

@@ -1,0 +1,66 @@
+﻿@model IEnumerable<DepozitApp.Models.Product>
+@{
+ ViewData["Title"] = "Products";
+}
+
+<h1>Products</h1>
+
+<p>
+ <a class="btn btn-primary" asp-action="Create">Add New Product</a>
+</p>
+
+<form method="get" class="row g-3 mb-3">
+ <div class="col-md-4">
+ <input type="text" name="searchString" value="@ViewData["CurrentFilter"]" class="form-control" placeholder="Search by name" />
+ </div>
+ <div class="col-md-3">
+ <select name="category" class="form-select">
+ <option value="">All categories</option>
+ @foreach (var c in (List<string>)ViewData["Categories"])
+ {
+ <option value="@c" @(ViewData["CurrentCategory"]?.ToString()==c?"selected":"")>@c</option>
+ }
+ </select>
+ </div>
+ <div class="col-md-3">
+ <select name="sortOrder" class="form-select">
+ <option value="">Price asc</option>
+ <option value="price_desc">Price desc</option>
+ <option value="qty">Quantity asc</option>
+ <option value="qty_desc">Quantity desc</option>
+ </select>
+ </div>
+ <div class="col-md-2">
+ <button type="submit" class="btn btn-secondary">Filter</button>
+ </div>
+</form>
+
+<table class="table table-striped">
+ <thead>
+ <tr>
+ <th>Name</th>
+ <th>Category</th>
+ <th>Price</th>
+ <th>Quantity</th>
+ <th>Created At</th>
+ <th></th>
+ </tr>
+ </thead>
+ <tbody>
+ @foreach (var item in Model)
+ {
+ <tr>
+ <td>@item.Name</td>
+ <td>@item.Category</td>
+ <td>@item.Price</td>
+ <td>@item.Quantity</td>
+ <td>@item.CreatedAt.ToString("g")</td>
+ <td>
+ <a class="btn btn-sm btn-info" asp-action="Details" asp-route-id="@item.Id">Details</a>
+ <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@item.Id">Edit</a>
+ <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+ </td>
+ </tr>
+ }
+ </tbody>
+</table>

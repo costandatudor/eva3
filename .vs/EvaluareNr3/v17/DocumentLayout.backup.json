@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\models\\depozitcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\models\\depozitcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|c:\\users\\pc\\desktop\\asp\\evaluarenr3\\depozitapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1A88F52-231A-42A7-B5A7-3756738FC109}|DepozitApp\\DepozitApp.csproj|solutionrelative:depozitapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 131,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "DepozitApp\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "DepozitApp\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:45:21.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Program.cs",
+              "RelativeDocumentMoniker": "DepozitApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Program.cs",
+              "RelativeToolTip": "DepozitApp\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:32:16.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "DepozitApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Models\\Product.cs",
+              "RelativeToolTip": "DepozitApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:29:07.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "DepozitApp\\Views\\Products\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "DepozitApp\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T10:45:54.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "DepozitApp\\Data\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "DepozitApp\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:32:46.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "DepozitApp\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Products\\Create.cshtml*",
+              "RelativeToolTip": "DepozitApp\\Views\\Products\\Create.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T10:45:40.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepozitContext.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Models\\DepozitContext.cs",
+              "RelativeDocumentMoniker": "DepozitApp\\Models\\DepozitContext.cs",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Models\\DepozitContext.cs",
+              "RelativeToolTip": "DepozitApp\\Models\\DepozitContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:31:29.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\appsettings.json",
+              "RelativeDocumentMoniker": "DepozitApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\appsettings.json",
+              "RelativeToolTip": "DepozitApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T10:37:34.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "DepozitApp\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "DepozitApp\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T10:45:48.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "DepozitApp\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "DepozitApp\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T10:45:31.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DepozitApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DepozitApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T10:46:11.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DepozitApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DepozitApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T10:46:25.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "DepozitApp\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\ASP\\EvaluareNr3\\DepozitApp\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "DepozitApp\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T10:46:00.165Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
